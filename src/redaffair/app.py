@@ -668,7 +668,7 @@ class AboutScreen(Screen):
         layout.add_widget(btn_linkedin)
 
         btn_github = Button(text='GitHub', font_size='30sp', size_hint=(1, 1))
-        btn_github.bind(on_press=lambda x: webbrowser.open('https://github.com/correspondenceadg-cmyk'))
+        btn_github.bind(on_press=lambda x: webbrowser.open('https://github.com/indelibleedifice'))
         layout.add_widget(btn_github)
 
         btn_donate = Button(text='Donate', font_size='30sp', size_hint=(1, 1))
